@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-200 antialiased font-sans selection:bg-indigo-500/30 selection:text-indigo-200;
+    /* Soft dark luxury background pattern */
+    background-image: 
+      radial-gradient(at 0% 0%, hsla(253,16%,7%,1) 0, transparent 50%), 
+      radial-gradient(at 50% 0%, hsla(225,39%,30%,0.2) 0, transparent 50%), 
+      radial-gradient(at 100% 0%, hsla(339,49%,30%,0.2) 0, transparent 50%);
+    background-attachment: fixed;
+    background-size: cover;
+  }
+}
+
+@layer components {
+  /* Premium Glassmorphism Panels */
+  .glass-panel {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 shadow-2xl;
+  }
+  
+  .glass-card {
+    @apply bg-slate-900/40 backdrop-blur-lg border border-slate-700/50 hover:border-slate-500/50 hover:bg-slate-800/50 transition-all duration-300;
+  }
+
+  .glass-input {
+    @apply w-full bg-slate-900/50 border border-slate-700/50 rounded-xl px-4 py-3 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent transition-all backdrop-blur-sm;
+  }
+  
+  .glass-button {
+    @apply bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-500 hover:to-blue-500 text-white shadow-[0_0_15px_rgba(79,70,229,0.3)] hover:shadow-[0_0_25px_rgba(79,70,229,0.5)] border border-indigo-400/20 font-bold transition-all duration-300 ease-out;
+  }
+
+  .glass-button-secondary {
+    @apply bg-white/5 hover:bg-white/10 text-white backdrop-blur-md border border-white/10 transition-all duration-300;
+  }
+
+  .glass-nav {
+    @apply fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-white/5 shadow-lg;
+  }
+
+  /* Neon Effects */
+  .neon-text {
+    text-shadow: 0 0 10px rgba(99, 102, 241, 0.5), 0 0 20px rgba(99, 102, 241, 0.3);
+  }
+
+  .neon-border {
+    box-shadow: inset 0 0 10px rgba(99, 102, 241, 0.2), 0 0 20px rgba(99, 102, 241, 0.2);
+  }
+
+  /* Custom Scrollbar for Dark Theme */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-slate-950;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-700 rounded-full hover:bg-slate-600 transition;
+  }
+}
+
+/* Modal Glow Enhancements */
+.modal-glow {
+  box-shadow: 0 0 100px -20px rgba(79, 70, 229, 0.5);
+}
